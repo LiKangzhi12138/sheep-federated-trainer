@@ -1,0 +1,11 @@
+.idea/
+datasets/
+exports/
+logs/
+models/
+runs/
+
+__pycache__/
+*.pyc
+
+yolo26n.pt

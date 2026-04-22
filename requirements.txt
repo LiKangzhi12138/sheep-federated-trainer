@@ -1,0 +1,7 @@
+# torch 请根据你的 CUDA 版本在 sheep-trainer 环境中单独安装
+ultralytics
+streamlit
+pandas
+matplotlib
+pyyaml
+pillow
